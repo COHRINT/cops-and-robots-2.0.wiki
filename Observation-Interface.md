@@ -17,6 +17,6 @@ The map display widget loads and displays an image of the cop's belief, position
 
 ### Video Container
 
-The interface displays two types of video feeds. The first feed type is a Raspberry Pi security camera feed, and the second is the cop video feed. These two types both are subclasses of the Video Container widget, differing only in their starting sizes and ROS topic to which they are subscribed.
+The interface displays two types of video feeds. The first feed type is a Raspberry Pi security camera feed, and the second is the cop video feed. These two types both are subclasses of the Video Container widget, differing only in their starting sizes and ROS topic to which they are subscribed. Additionally, the Cop video feed requires some intermediate processing to convert from BGR to RGB image format.
 
 An instance of the VideoContainer widget contains a VideoCanvas widget onto which the video frames are painted. The VideoCanvas widget only has an overidden paintEvent method.
