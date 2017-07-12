@@ -1,0 +1,2 @@
+# The Caught Script
+The Caught Script uses OpenCV's color masking and contour area calculating abilities to determine the proximity between a cop and a robber robot. There are two versions of the Caught Script, 
