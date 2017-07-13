@@ -1,5 +1,5 @@
 ## Overview
-The Caught Script uses OpenCV's color masking and contour area calculating abilities to determine the proximity between a cop and a robber robot. There are **two** versions of the Caught Script, one designed to be run _locally on an Odroid_, analyzing its own image feed, and one designed to be run _remotely on a computer_, where the computer analyzes the cops image feed. Both scripts subscribe to the cops image feed rostopics. Running the caught script _locally on the Odroid_ is recommended for performance purposes. 
+The Caught Script uses OpenCV's color masking and contour area calculating abilities to determine the proximity between a cop and a robber robot. There are **two** versions of the Caught Script, one designed to be run _locally on an Odroid_, analyzing its own image feed, and one designed to be run _remotely on a computer_, where the computer analyzes the cops image feed. Both scripts subscribe to the cop's image feed rostopics. Running the caught script _locally on the Odroid_ is recommended for performance purposes. 
 
 ## OpenCV's Color Masking and Contour-Area-Finding
 
@@ -11,6 +11,9 @@ Documented on the github as caught/odroid/odroid_caught_robber
 
 ## Computer Caught Script
 (caught_robber.py)
+
+## Multiple Cops and Robbers
+It works!
 
 
 
