@@ -8,4 +8,6 @@ The solution developed for this problem revolved around editing the file in the 
 The Turtlebot's stuck movement reaction is a 2 part movement.
 1. The Turtlebot moves backwards
 2. The Turtlebot turns to the opposite direction as the side of bumper depression
-For example, say the Turtlebot chips the wall as its turning right. The Turtlebot would enter state 1 and back up. Then, the Turtlebot would enter state 2 and turn left. 
+
+### Example Scenario
+Say the Turtlebot chips the wall as its turning right. The Turtlebot would enter state 1 and back up. Then, the Turtlebot would enter state 2 and turn left. 
