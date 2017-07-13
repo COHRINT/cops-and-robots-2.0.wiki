@@ -10,4 +10,4 @@ The Turtlebot's stuck movement reaction is a 2 part movement.
 2. The Turtlebot turns to the opposite direction as the side of bumper depression
 
 ### Example Scenario
-Say the Turtlebot chips the wall as its turning right. The Turtlebot would enter state 1 and back up. Then, the Turtlebot would enter state 2 and turn left. 
+Say the Turtlebot chips the wall as its turning right. The Turtlebot would enter state 1 and back up. Then, the Turtlebot would enter state 2 and turn left. Control of the Turtlebot's velocity commands would then be given back to the package.
