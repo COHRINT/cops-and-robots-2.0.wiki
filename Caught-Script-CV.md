@@ -2,6 +2,13 @@
 The Caught Script uses OpenCV's color masking and contour area calculating abilities to determine the proximity between a cop and a robber robot. There are **two** versions of the Caught Script, one designed to be run _locally on an Odroid_, analyzing its own image feed, and one designed to be run _remotely on a computer_, where the computer analyzes the cop's image feed. Both scripts subscribe to the cop's image feed rostopics. Running the caught script _locally on the Odroid_ is recommended for performance purposes. 
 
 ## OpenCV's Color Masking and Contour-Area-Finding
+When the callback receives an image from the cop's image topic (/<cop_name>/camera/rgb/image_color) it converts the sensor_msgs.Image to a cv image using cv_bridge. The caught node in its initialization created a robber_info dictionary that contains the RGB color values of the robber(s) and converted the rosparam catch_dist to a pixel area magnitude called caught_val. After color masking the cv image for the robber's colors, it creates contour lines based on the color masking. The callback then finds the largest contour and calculates its area. If the resulting area is larger than caught_val the callback will publish a the robber's name to the caught topic.
+
+## Jail Robber
+After the caught_callback publishes, further image analysis is stopped until the /caught_confirm callback (jail_robber()) receives a message. If the message confirms the catch, then the caught_callback will no longer check for that robber's colors. If the message is negative, then the caught_callback will ignore a certain number of proceeding Image msgs, enough for the cop to move and no longer be viewing the object causing the false catch.
+
+## Subscribers to /caught
+In version 1.6 and 2.0, the observation interface opens a popup box that prompts the user to either confirm the catch of the robber or label it as a false catch. This response is then published to /caugth_confirm. Testing can be done by executing the test_caught.py file. 
 
 ## Distance -> Pixel Calibration
 
@@ -11,6 +18,8 @@ Documented on the github as caught/odroid/odroid_caught_robber
 
 ## Computer Caught Script
 (caught_robber.py)
+
+## Launch
 
 ## Multiple Cops and Robbers
 It works!
