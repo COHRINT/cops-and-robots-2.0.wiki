@@ -35,19 +35,3 @@ This version runs on a computer. It is significantly slower than running on the 
 Add each additional robber's RBG values to robber_colors.yaml on each machine running a caught script. The caught script will then expand its search for that robber.
 #### Multiple Cops
 For each additional cop install the caught package and update the robber_colors.yaml file. Simply launch caught.launch on each cop. (Although the caught script for a computer permits analysis of multiple cops' video feed, it does not guarantee equal number of frames being analyzed for both cops. Depending on connectivity, one cop may get a larger percentage of their frames being analyzed over another cop.)
-
-
-
-
-To run:
-    $ ROS_NAMESPACE=<cop name>/camera/rgb rosrun image_proc image_proc
-    9
-    topic_name: /<cop_name>/camera/rgb/image_color
-
-    To view video feed from cop:
-    $ rosrun image_view image_view image:=/<cop_name>/camera/rgb/image_color
-
-To Run Caught Script on Computer
-$ roslaunch cops_and_robots/launch/caughtDemoCompProc.launch
-
-$ roslaunch caught caught.launch
