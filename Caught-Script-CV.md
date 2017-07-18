@@ -11,7 +11,7 @@ After the caught_callback publishes, further image analysis is stopped until the
 In version 1.6 and 2.0, the observation interface opens a popup box that prompts the user to either confirm the catch of the robber or label it as a false catch. This response is then published to /caugth_confirm. Testing can be done by executing the test_caught.py file. 
 
 ## Distance -> Pixel Calibration
-### Directory: CnR_2.0/caught/calib
+##### Directory: CnR_2.0/caught/calib
 A convenient interface for configuring the "catch distance," distance between a cop and robber robot to declare that the cop has actually caught the robber. Simply add the cmd line arg catch_dist:="#" when launching odroid_caught.launch on the odroids or in caught.launch when running on a local computer. Pass in the value of this arg when including the file in another launch file. To re-calibrate: Gather points and insert them into dist_pixel_calib.csv. (the .ods format exists to generate the .csv using LibreOffice). find_cam_calib.py currently outputs the best quadratic fit of the camera data. Future projects may include fitting an exponential equation to the data and then using those coefficients for the catch distance interface.    
 
 ## Odroid Caught Script
