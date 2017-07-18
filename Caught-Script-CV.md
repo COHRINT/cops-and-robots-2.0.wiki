@@ -8,7 +8,7 @@ When the caught_callback receives an image from the cop's image topic (/<cop_nam
 After the caught_callback publishes, further image analysis is stopped until the /caught_confirm callback (jail_robber()) receives a message. If the message confirms the catch, then the caught_callback will no longer check for that robber's colors. If the message is negative, then the caught_callback will ignore a certain number of proceeding Image msgs, enough for the cop to move and no longer be viewing the object causing the false catch.
 
 ## Subscribers to /caught
-In version 1.6 and 2.0, the observation interface opens a popup box that prompts the user to either confirm the catch of the robber or label it as a false catch. This response is then published to /caugth_confirm. Testing can be done by executing the test_caught.py file. 
+In version 1.6 and 2.0, the observation interface opens a popup box that prompts the user to either confirm the catch of the robber or label it as a false catch. This response is then published to /caught_confirm. Testing can be done by executing the test_caught.py file. 
 
 ## Distance -> Pixel Calibration
 ##### Directory: CnR_2.0/caught/calib
