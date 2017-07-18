@@ -31,7 +31,10 @@ This recommended version is meant to be run locally on a cop's Odroid. It can be
 This version runs on a computer. It is significantly slower than running on the Odroid, by >50% depending on wireless connectivity. Multiple cop capability is available by altering the caught.launch file in the node caught_robber's 'cops' param, adding to the list. Multiple cop mode would be better carried out by running the caught script on each cop's Odroid. This version is best used for testing the color masking, using the roslaunch param 'show_mask' when launching with /caught/launch/caught.launch. 'show_mask' will display the color mask CV applies according to the values specified in robber_colors.yaml. This version requires that a launch file that launches 3dsensor.launch (such as caughtDemoCompProc.launch for teleop control also or vicon_nav.launch) run locally on the Odroid in order to properly configure the camera. Those launch files already have the correct 3dsensor launch params. 
 
 ## Multiple Cops and Robbers
-It works!
+* Multiple Robbers
+Add each additional robber's RBG values to robber_colors.yaml on each machine running a caught script. The caught script will then expand its search for that robber.
+* Multiple Cops
+For each additional cop install the caught package and update the robber_colors.yaml file. Simply launch caught.launch on each cop. (Although the caught script for a computer permits analysis of multiple cops' video feed, it does not guarantee equal number of frames being analyzed for both cops. Depending on connectivity, one cop may get a larger percentage of their frames being analyzed over another cop.)
 
 
 
