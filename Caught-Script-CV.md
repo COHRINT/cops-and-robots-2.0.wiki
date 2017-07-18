@@ -17,10 +17,10 @@ A convenient interface for configuring the "catch distance," distance between a 
 ## Launch
 For running the caught script on:
 * **Odroid**
-1. run/include the caught.launch file in the caught rospackage.
+1. On Odroid: run/include the caught.launch file in the caught rospackage.
 * **Computer**
-1. run/include the caught.launch file in the caught rospackage.
-2. run/include 3dsensor.launch with correct params (e.g. caughtDemoCompProc.launch or vicon_nav.launch)
+1. On Computer: run/include the caught.launch file in the caught rospackage.
+2. On Odroid: run/include 3dsensor.launch with correct params (e.g. caughtDemoCompProc.launch or vicon_nav.launch)
 
 ## Odroid Caught Script
 ##### caught/odroid/caught_robber.py
