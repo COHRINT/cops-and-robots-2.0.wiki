@@ -4,23 +4,23 @@ The Caught Script uses OpenCV's color masking and contour area calculating abili
 ## OpenCV's Color Masking and Contour-Area-Finding
 When the caught_callback receives an image from the cop's image topic (/<cop_name>/camera/rgb/image_color) it converts the sensor_msgs.Image to a cv image using cv_bridge. The caught node in its initialization created a robber_info dictionary that contains the RGB color values of the robber(s) and converted the rosparam catch_dist to a pixel area magnitude called caught_val. After color masking the cv image for the robber's colors, it creates contour lines based on the color mask. The callback then finds the largest contour and calculates its area. If the resulting area is larger than caught_val, the callback will publish the robber's name to the caught topic.
 
-## Jail Robber
-After the caught_callback publishes, further image analysis is stopped until the /caught_confirm callback (jail_robber()) receives a message. If the message confirms the catch, then the caught_callback will no longer check for that robber's colors. If the message is negative, then the caught_callback will ignore a certain number of proceeding Image msgs, enough for the cop to move and no longer be viewing the object causing the false catch (wait_time). 
-
-## Subscribers to /caught
-In version 1.6 and 2.0, the observation interface opens a popup box that prompts the user to either confirm the catch of the robber or label it as a false catch. This response is then published to /caught_confirm. Testing can be done by executing the test_caught.py file. 
-
 ## Distance -> Pixel Calibration
 ##### Directory: CnR_2.0/caught/calib
-A convenient interface for configuring the "catch distance," distance between a cop and robber robot to declare that the cop has actually caught the robber. Simply add the cmd line arg catch_dist:="#" when launching odroid_caught.launch on the odroid or in caught.launch when running on a remote computer. Pass in the value of this arg when including the file in another launch file. To re-calibrate: Gather points and insert them into dist_pixel_calib.csv. (the .ods format exists to generate the .csv using LibreOffice). find_cam_calib.py currently outputs the best quadratic fit of the camera data. Future projects may include fitting an exponential equation to the data and then using those coefficients for the catch distance interface.    
+A convenient interface for configuring the "catch distance," distance between a cop and robber robot to declare that the cop has actually caught the robber. Simply add the cmd line arg catch_dist:="#" when launching odroid_caught.launch on the odroid or in caught.launch when running on a remote computer. Pass in the value of this arg when including the file in another launch file. To re-calibrate: Gather points and insert them into dist_pixel_calib.csv. (the .ods format exists to generate the .csv using LibreOffice). find_cam_calib.py currently outputs the best quadratic fit of the camera data. Future projects may include fitting an exponential equation to the data and then using those coefficients for the catch distance interface. 
 
-## Launch
+## Launching
 For running the caught script on:
 * **Odroid**
 1. On Odroid: run/include the caught.launch file in the caught rospackage.
 * **Computer**
 1. On Computer: run/include the caught.launch file in the caught rospackage.
 2. On Odroid: run/include 3dsensor.launch with correct params (e.g. caughtDemoCompProc.launch or vicon_nav.launch)
+
+## Subscribers to /caught
+In version 1.6 and 2.0, the observation interface opens a popup box that prompts the user to either confirm the catch of the robber or label it as a false catch. This response is then published to /caught_confirm. Testing can be done by executing the test_caught.py file. 
+
+## Jail Robber
+After the caught_callback publishes, further image analysis is stopped until the /caught_confirm callback (jail_robber()) receives a message. If the message confirms the catch, then the caught_callback will no longer check for that robber's colors. If the message is negative, then the caught_callback will ignore a certain number of proceeding Image msgs, enough for the cop to move and no longer be viewing the object causing the false catch (wait_time). 
 
 ## Odroid Caught Script
 ##### caught/odroid/caught_robber.py
