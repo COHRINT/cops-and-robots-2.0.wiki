@@ -12,7 +12,7 @@ In version 1.6 and 2.0, the observation interface opens a popup box that prompts
 
 ## Distance -> Pixel Calibration
 ##### Directory: CnR_2.0/caught/calib
-A convenient interface for configuring the "catch distance," distance between a cop and robber robot to declare that the cop has actually caught the robber. Simply add the cmd line arg catch_dist:="#" when launching odroid_caught.launch on the odroids or in caught.launch when running on a local computer. Pass in the value of this arg when including the file in another launch file. To re-calibrate: Gather points and insert them into dist_pixel_calib.csv. (the .ods format exists to generate the .csv using LibreOffice). find_cam_calib.py currently outputs the best quadratic fit of the camera data. Future projects may include fitting an exponential equation to the data and then using those coefficients for the catch distance interface.    
+A convenient interface for configuring the "catch distance," distance between a cop and robber robot to declare that the cop has actually caught the robber. Simply add the cmd line arg catch_dist:="#" when launching odroid_caught.launch on the odroid or in caught.launch when running on a remote computer. Pass in the value of this arg when including the file in another launch file. To re-calibrate: Gather points and insert them into dist_pixel_calib.csv. (the .ods format exists to generate the .csv using LibreOffice). find_cam_calib.py currently outputs the best quadratic fit of the camera data. Future projects may include fitting an exponential equation to the data and then using those coefficients for the catch distance interface.    
 
 ## Odroid Caught Script
 Documented on the github as caught/odroid/odroid_caught_robber
