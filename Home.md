@@ -1,8 +1,8 @@
 Welcome to the Cops and Robots 2.0 wiki! Visit www.cohrint.info to learn more about the lab.
 
 To find instructions on installing and running the experiment:
-* [Installing Cops and Robots 2.0]()
-* [Running an experiment]()
+* [Installing Cops and Robots 2.0](https://github.com/COHRINT/cops-and-robots-2.0/wiki/Installing-Cops-and-Robots-2.0)
+* [Running an experiment](https://github.com/COHRINT/cops-and-robots-2.0/wiki/Running-an-experiment)
 
 For more information on particular components of the experiment:
 * [Policy translator](https://github.com/COHRINT/cops-and-robots-2.0/wiki/Policy-Translator)
