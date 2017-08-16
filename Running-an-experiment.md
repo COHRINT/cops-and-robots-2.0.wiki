@@ -81,10 +81,10 @@ $ export ROS_IP=<current machine IP>
 ```
 before launching any ROS services or programs. On these machines, the two above export commands will need to run for every terminal window opened. To test if the distributed machines can see the master machine, run
 ```
-rostopic list
+$ rostopic list
 ```
 Many topics should appear. If not, the ROS_MASTER_URI is mostly likely not set correctly. Next pick a topic that is definitely publishing, like /tf, and run:
 ```
-rostopic echo <topic name>
+$ rostopic echo <topic name>
 ```
 If the topics can be listed but not echoed, then the ROS_IP of the distributed machine is most likely incorrect.
