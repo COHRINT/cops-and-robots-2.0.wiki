@@ -1,0 +1,1 @@
+* [Testing the custom sidebar](https://github.com/COHRINT/cops-and-robots-2.0/wiki)
