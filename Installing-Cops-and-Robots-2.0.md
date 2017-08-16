@@ -11,11 +11,11 @@ The virtual environment can be deleted in its entirety by deleting the direction
 This may not be an up to date list of all dependencies for the project. In order to find the most up to date list of dependencies, consult the install script.
 
 ##### System
-* virtualenv
+* python-pip
 * python-pyqt5
 
 ##### Python
-*
-*
-*
-*
+* virtualenv
+* PyYAML
+* scipy
+* matplotlib
