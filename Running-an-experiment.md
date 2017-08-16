@@ -5,7 +5,7 @@ A full experiment consists of running the policy translator service, the observa
 #### 1) Configure experiment
 First navigate to the CnR2 folder, run `$ cnr2` to activate the CnR2 virtual environment, and then run:
 ```
-python gui.py
+$ python gui.py
 ```
 This is where the robots to be used, their type, and their planner type can be configured.
 ![Config UI](placeholder.com)
@@ -17,42 +17,42 @@ All programs launched when following instructions in the terminal can be launche
 
 First, in a new window, run:
 ```
-roscore
+$ roscore
 ```
 Then, in another window,
 ```
-roslaunch launch/vicon_sys.launch
+$ roslaunch launch/vicon_sys.launch
 ```
 Next, the policy translator and observation interface have to be started. Make sure the CnR2 virtual environment is activated by running `$ cnr2` in a new window, then
 ```
-roslaunch policy_translator policy_translator_server.launch
+$ roslaunch policy_translator policy_translator_server.launch
 ```
 In another window, `$ cnr2`, and then
 ```
-roslaunch observation_interface interface.launch cop:=<cop robot>
+$ roslaunch observation_interface interface.launch cop:=<cop robot>
 ```
 replacing <cop robot> with the name of the cop whose video feed is to be displayed in the interface.
 
 #### 3) Launching robots and cameras
 In separate windows for each robot,
 ```
-ssh odroid@<robot>
+$ ssh odroid@<robot>
 ```
 replacing <robot> with the robot name. Once connected, on each robot run,
 ```
-roslaunch vicon_nav.launch
+$ roslaunch vicon_nav.launch
 ```
 
 Next open another window (almost done!) and in separate tabs, run
 ```
-ssh pi@cam<cam number>
+$ ssh pi@cam<cam number>
 ```
 then, when connected
 ```
-roslaunch usb_cam usb_cam.launch
+$ roslaunch usb_cam usb_cam.launch
 ```
 #### 4) Start experiment
-Finally, switch back to the orginal window and hit 'enter' to start the experiment by running the main Python code.
+Finally, switch back to the original window and hit 'enter' to start the experiment by running the main Python code.
 
 Instructions on using the observation interface can be found [here](https://github.com/COHRINT/cops-and-robots-2.0/wiki/Observation-Interface).
 
