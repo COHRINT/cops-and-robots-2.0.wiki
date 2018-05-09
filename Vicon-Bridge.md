@@ -1,6 +1,6 @@
 # Vicon Bridge Package
 
-To set up the Vicon Bridge package on a new computer, follow the below steps.
+To set up the Vicon Bridge package on a new computer, follow the steps below.
 
 1. $ git clone https://github.com/ethz-asl/vicon_bridge.git
 2. Replace the vicon_bridge/src/vicon_bridge.cpp with the vicon_bridge.cpp file in this repository
