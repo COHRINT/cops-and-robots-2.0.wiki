@@ -10,4 +10,4 @@ For more information on particular components of the experiment:
 * [Computer vision to catch robots](https://github.com/COHRINT/cops-and-robots-2.0/wiki/Caught-Script-CV)
 * [Modified Turtlebot movement](https://github.com/COHRINT/cops-and-robots-2.0/wiki/Modified-Stuck-Movement)
 * [ROS components of the experiment](https://github.com/COHRINT/cops-and-robots-2.0/wiki/ROS)
-* [Building The Vicon Bridge Pacakge]()
+* [Building The Vicon Bridge Pacakge](https://github.com/COHRINT/cops-and-robots-2.0/wiki/Vicon-Bridge)
