@@ -3,10 +3,8 @@ A full experiment consists of running the policy translator service, the observa
 ## Steps
 
 #### 1) Configure experiment
-First navigate to the CnR2 folder, run `$ cnr2` to activate the CnR2 virtual environment, and then run:
-```
-$ python gui.py
-```
+First navigate to the CnR2 folder, run `$ cnr2` to activate the CnR2 virtual environment, and then edit: config/config.yaml to the robot configuration desired. 
+
 This is where the robots to be used, their type, and their planner type can be configured.
 ![Config UI](placeholder.com)
 
